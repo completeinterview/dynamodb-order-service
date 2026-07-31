@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+# These ${...} values are read from your .env file (via spring-dotenv).
+aws:
+  region: ${AWS_REGION:ap-south-1}
+  access-key-id: ${AWS_ACCESS_KEY_ID}
+  secret-access-key: ${AWS_SECRET_ACCESS_KEY}
+
+dynamodb:
+  table-name: Orders
